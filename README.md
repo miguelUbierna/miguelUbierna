@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Miguel 👋</h1>
+<h1 align="center">Hi, I'm Miguel 👋</h1>
 <h3 align="center">Data Engineer 🛠️ | Microsoft Azure Ecosystem ☁️ | Big Data & Analytics 📊</h3>
 
 <p align="center">
@@ -7,23 +7,23 @@
 
 ---
 
-### 🧑‍💻 Sobre mí
+### 🧑‍💻 About me
 
-- 🎓 Estudiando el **Máster en Big Data & Advanced Analytics** (ICAI-ICADE, Comillas)
-- 💼 Actualmente currando como **Data Engineer**, construyendo pipelines end-to-end en el ecosistema Azure
-- 🔧 Vengo del mundo backend/.NET, así que me gusta tanto mover datos como programar bien lo que hay detrás
-- 🌱 Aprendiendo a fondo **Databricks**, **Microsoft Fabric** y **PySpark** para procesamiento a escala
-- ⚡ Certificado en Microsoft Fabric Data Engineer Associate, Azure AI Fundamentals y Power Platform
+- 🎓 Studying a **Master's in Big Data & Advanced Analytics** at ICAI-ICADE, Comillas
+- 💼 Currently working as a **Data Engineer**, building end-to-end pipelines across the Azure ecosystem
+- 🔧 Coming from a backend/.NET background, so I care about moving data *and* the code behind it
+- 🌱 Deep-diving into **Databricks**, **Microsoft Fabric** and **PySpark** for large-scale data processing
+- ⚡ Certified in Microsoft Fabric Data Engineer Associate, Azure AI Fundamentals and Power Platform
 
 ---
 
-### 🛠️ Stack tecnológico
+### 🛠️ Tech Stack
 
-**Lenguajes**
+**Languages**
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
   <img src="https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
 </p>
@@ -32,22 +32,20 @@
 
 <p>
   <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Synapse_Analytics-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data_Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Synapse_Analytics-003057?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Fabric-742774?style=for-the-badge&logo=microsoft&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data_Factory-00BCF2?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 </p>
 
-**Bases de datos & almacenamiento**
+**Databases**
 
 <p>
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data_Warehousing-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data_Modelling-336791?style=for-the-badge&logo=databricks&logoColor=white" />
 </p>
 
-**Herramientas**
+**Tools**
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
@@ -59,17 +57,17 @@
 
 ---
 
-### 🚀 Lo que más me gusta hacer
+### 🚀 What I enjoy working on
 
-- 🔄 Diseñar pipelines de datos end-to-end (raw → enriched → data marts)
-- 🌐 Integrar datos desde APIs, bases de datos, SFTP y plataformas externas
-- ⚙️ Procesar datos a gran escala con **PySpark**
-- 📈 Convertir datasets curados en dashboards útiles con **Power BI**
-- 🕸️ Web scraping para nutrir pipelines con nuevas fuentes de datos
+- 🔄 Designing end-to-end data pipelines (raw → enriched → data marts)
+- 🌐 Integrating data from APIs, databases, SFTP and third-party platforms
+- ⚙️ Large-scale data processing with **PySpark**
+- 📈 Turning curated datasets into useful dashboards with **Power BI**
+- 🕸️ Web scraping to feed pipelines with new data sources
 
 ---
 
-### 📫 Contacto
+### 📫 Contact
 
 <p align="left">
   <a href="mailto:m.ubiernagutierrez@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -82,5 +80,5 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=miguelUbierna&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com/?user=miguelUbierna&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
