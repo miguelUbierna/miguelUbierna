@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0078D4,100:742774&height=220&section=header&text=Miguel%20Ubierna&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Data%20Engineer%20%7C%20Azure%20%7C%20Big%20Data%20%26%20Analytics&descAlignY=58&descSize=18" alt="Header banner" />
-</p>
+<h1 align="center">Hi, I'm Miguel 👋</h1>
+<h3 align="center">Data Engineer 🛠️ | Microsoft Azure Ecosystem ☁️ | Big Data & Analytics 📊</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2496ED&center=true&vCenter=true&width=500&lines=Building+data+pipelines+%F0%9F%9A%B0;ETL+%2F+ELT+%7C+Data+Warehousing+%F0%9F%93%A6;Azure+Synapse+%2B+PySpark+%2B+SQL+%F0%9F%9A%80;Turning+raw+data+into+insights+%F0%9F%93%88" alt="Typing SVG" />
