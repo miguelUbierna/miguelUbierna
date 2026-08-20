@@ -9,10 +9,11 @@
 
 ### 🧑‍💻 About me
 
-- 🎓 Studying a **Master's in Big Data & Advanced Analytics** at ICAI-ICADE, Comillas
+- 🎓 Computer Engineer, with a Master's in Big Data & Advanced Analytics from ICAI-ICADE, Comillas
 - 💼 Currently working as a **Data Engineer**, building end-to-end pipelines across the Azure ecosystem
 - 🔧 Coming from a backend/.NET background, so I care about moving data *and* the code behind it
 - 🌱 Deep-diving into **Databricks**, **Microsoft Fabric** and **PySpark** for large-scale data processing
+- 🤖 I use AI tools day to day to speed up development and iterate faster
 - ⚡ Certified in Microsoft Fabric Data Engineer Associate, Azure AI Fundamentals and Power Platform
 
 ---
@@ -37,12 +38,6 @@
   <img src="https://img.shields.io/badge/Data_Factory-00BCF2?style=for-the-badge&logo=microsoftazure&logoColor=white" />
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
-
-**Databases**
-
-<p>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
 
 **Tools**
@@ -71,14 +66,4 @@
 
 <p align="left">
   <a href="mailto:m.ubiernagutierrez@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=miguelUbierna&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=miguelUbierna&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
