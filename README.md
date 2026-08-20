@@ -14,7 +14,6 @@
 - 🔧 Coming from a backend/.NET background, so I care about moving data *and* the code behind it
 - 🌱 Deep-diving into **Databricks**, **Microsoft Fabric** and **PySpark** for large-scale data processing
 - 🤖 I use AI tools day to day to speed up development and iterate faster
-- ⚡ Certified in Microsoft Fabric Data Engineer Associate, Azure AI Fundamentals and Power Platform
 
 ---
 
@@ -59,6 +58,39 @@
 - ⚙️ Large-scale data processing with **PySpark**
 - 📈 Turning curated datasets into useful dashboards with **Power BI**
 - 🕸️ Web scraping to feed pipelines with new data sources
+
+---
+
+### 🏆 Certifications
+
+<table>
+  <tr>
+    <td align="center" width="180">
+      <a href="https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/">
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="90" /><br />
+        <sub><b>Fabric Data Engineer Associate</b></sub>
+      </a>
+    </td>
+    <td align="center" width="180">
+      <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/">
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="90" /><br />
+        <sub><b>Azure AI Fundamentals</b></sub>
+      </a>
+    </td>
+    <td align="center" width="180">
+      <a href="https://learn.microsoft.com/en-us/credentials/certifications/power-platform-functional-consultant-associate/">
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="90" /><br />
+        <sub><b>Power Platform Functional Consultant Associate</b></sub>
+      </a>
+    </td>
+    <td align="center" width="180">
+      <a href="https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/">
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="90" /><br />
+        <sub><b>Power Platform Fundamentals</b></sub>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 
