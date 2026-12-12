@@ -70,37 +70,35 @@
 
 ### 🏆 Certifications
 
-<table>
+<table align="center">
   <tr>
-    <td align="center" width="180">
+    <td align="center" valign="top" width="20%">
       <a href="https://www.databricks.com/training/catalog/databricks-fundamentals-accreditation-2308">
-        <img src="https://cdn.simpleicons.org/databricks/FF3621" width="90" /><br />
+        <img src="assets/databricks-fundamentals.png" height="100" /><br />
         <sub><b>Databricks Fundamentals</b></sub>
       </a>
     </td>
-    <td align="center" width="180">
+    <td align="center" valign="top" width="20%">
       <a href="https://learn.microsoft.com/en-us/credentials/certifications/fabric-data-engineer-associate/">
-        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="90" /><br />
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" height="100" /><br />
         <sub><b>Fabric Data Engineer Associate</b></sub>
       </a>
     </td>
-    <td align="center" width="180">
+    <td align="center" valign="top" width="20%">
       <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/">
-        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="90" /><br />
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" height="100" /><br />
         <sub><b>Azure AI Fundamentals</b></sub>
       </a>
     </td>
-  </tr>
-  <tr>
-    <td align="center" width="180">
+    <td align="center" valign="top" width="20%">
       <a href="https://learn.microsoft.com/en-us/credentials/certifications/power-platform-functional-consultant-associate/">
-        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" width="90" /><br />
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-associate-badge.svg" height="100" /><br />
         <sub><b>Power Platform Functional Consultant Associate</b></sub>
       </a>
     </td>
-    <td align="center" width="180">
+    <td align="center" valign="top" width="20%">
       <a href="https://learn.microsoft.com/en-us/credentials/certifications/power-platform-fundamentals/">
-        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" width="90" /><br />
+        <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" height="100" /><br />
         <sub><b>Power Platform Fundamentals</b></sub>
       </a>
     </td>
